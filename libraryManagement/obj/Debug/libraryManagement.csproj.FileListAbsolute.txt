@@ -1,0 +1,8 @@
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\bin\Debug\libraryManagement.exe.config
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\bin\Debug\libraryManagement.exe
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\bin\Debug\libraryManagement.pdb
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\obj\Debug\libraryManagement.csproj.AssemblyReference.cache
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\obj\Debug\libraryManagement.csproj.CoreCompileInputs.cache
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\obj\Debug\libraryManagement.exe
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\obj\Debug\libraryManagement.pdb
+C:\Users\TR595UP\source\repos\libraryManagement\libraryManagement\obj\Debug\libraryManagement.exe.config
